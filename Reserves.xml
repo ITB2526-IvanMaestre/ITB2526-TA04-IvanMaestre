@@ -1,0 +1,62 @@
+<Agencia>
+    <Reserves>
+        <Client>
+            <Nom>Klee</Nom>
+            <Cognom_1>Windsom</Cognom_1>
+            <Cognom_2>Paul</Cognom_2>
+            <DNI>49850627D</DNI>
+        </Client>
+        <Reserva>
+            <Data>
+                <Any>2025</Any>
+                <Mes>Nov</Mes>
+                <Dia>12</Dia>
+                <Hora>10:24</Hora>
+            </Data>
+            <Tipus_Reserva>
+                <Vol>
+                    <Avio>
+                        <Model>AirbusA380</Model>
+                        <Seient>C-32</Seient>
+                    </Avio>
+                    <Aeroport>
+                        <Nom>Favonious</Nom>
+                        <Ciutat>Berlin</Ciutat>
+                    </Aeroport>
+                    <Origen>
+                        <Ciutat_Origen>Bremen</Ciutat_Origen>
+                        <País_Origen>Alemania</País_Origen>
+                    </Origen>
+                    <Desti>
+                        <Ciutat_Desti>Kumamoto</Ciutat_Desti>
+                        <Pais_Desti>Japo</Pais_Desti>
+                    </Desti>
+                    <Hora_Sortida>09:15</Hora_Sortida>
+                    <Hora_Arribada>23:35</Hora_Arribada>
+                </Vol>
+                <Hotel>
+                    <Nom>Tamoto</Nom>
+                    <Localitat>Barcelona</Localitat>
+                    <Durada_Estància>
+                        <Dies>4 dies</Dies>
+                    </Durada_Estància>
+                    <Habitacio_Asignada>
+                        <Numero_Habitacio>Habitació 128</Numero_Habitacio>
+                        <Comoditats>
+                            <Cuina>Cuina: No</Cuina>
+                            <Lavavo>Lavavos: 1</Lavavo>
+                            <Dormitori>
+                                <Numero_Dormitoris>Dormitoris: 1</Numero_Dormitoris>
+                                <Numero_Llits>Llits disponibles: 2</Numero_Llits>
+                                <Armaris>Armaris: 1</Armaris>
+                                <Televisio>Televisió: Si</Televisio>
+                            </Dormitori>
+                            <Salo>Saló: No</Salo>
+                        </Comoditats>
+                    </Habitacio_Asignada>
+                </Hotel>
+            </Tipus_Reserva>
+        </Reserva>
+    </Reserves>
+</Agencia>
+
